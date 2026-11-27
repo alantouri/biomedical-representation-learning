@@ -74,15 +74,3 @@ tests/      unit tests; integration tests skip without the download
 configs/    default.yaml — settings behind reported results
 figures/ results/   generated outputs
 ```
-
-## License
-
-[MIT](LICENSE)
-
-## Author
-
-Athanasia Lantouri
-
-Applied Machine Learning | Interpretable AI | Biomedical Data Science
-
-GitHub: <https://github.com/lant96>
